@@ -1,0 +1,79 @@
+@font-face {
+    font-family: 'Inter';
+    src: url(./Inter/Inter-VariableFont_opsz\,wght.ttf ) format(truetype);
+}
+
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter';
+    background-color: rgba(27, 27, 27, 1);
+    align-items: center;
+    display: flex;
+    color: rgba(255, 255, 255, 1);
+    flex-direction: column;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 36px;
+    width: 100%;
+    margin-bottom: 20px;
+}
+
+hr {
+    height: 3px;
+    margin-top: 5px;
+    width: 95%;
+    background-color: rgb(153, 0, 0);
+    border: 0;
+}
+
+.box-game {
+    background-color: rgba(51, 51, 51, 1);
+    border-radius: 8px;
+    text-align: center;
+    width: 359px;
+    padding: 15px;
+    height: 306px;
+    display: flex;
+    gap: 9px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.box-game button {
+ 
+    width: 333px;
+    height: 29px;
+    color: white;
+    text-transform: uppercase;
+    padding: 8px;
+    border: 0;
+    background-color: rgba(139, 0, 0, 1);
+}
+
+.box-game img {
+    width: 333px;
+    height: 140px;
+}
+
+p {
+    color: rgba(204, 204, 204, 1);
+}
+button:hover{
+    background-color:rgb(172, 5, 5); ;
+}
